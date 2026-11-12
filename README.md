@@ -12,7 +12,7 @@ A person currently in UK doing education (college) and planning to do university
 <p>Chinese (Both) ✔️ | English ✔️ | Japanese (In Progress)</p>
 <p>國語 ✔️ | 廣東話 ✔️｜英文 ✔️ | 日文 (學習中）</p>
 
-- I found my last piece to completely stop all the voice inside my mind. I just need something to distract my brain to think all of those thing. However life move on and my final goal is to find a aviation job and then use those money to the things that I want. (Most money to my Oshi(X). Extra update: One other problem that got bother with me for long time also got solved now which make me even more happy more then before! If you found difficult to speak to me in English you can use Chinese to communicate!
+- I found my last piece to completely stop all the voice inside my mind. I just need something to distract my brain to think all of those thing. However life move on and my final goal is to find a aviation job and then use those money to the things that I want. (Most money to my Oshi(X). Extra update: One other problem that got bother with me for long time also got solved now which make me even more happy more then before! If you found difficult to speak to me in English you can use Chinese to communicate!...nvm i still feel shit
 
 - 我找到了最後一塊拼圖，可以讓我暫時停止腦海裡那些不斷出現的聲音。我只需要找到一些事情分散自己的注意力，不再一直思考那些事情。不過，生活還是要繼續向前，而我最後的目標，就是找到一份航空業的工作，然後用自己賺到的錢去做真正想做的事情。大部分的錢都會花在我的 Oshi（X）身上。 額外更新:另一個困擾我很長一段時間的問題,現在也解決了,讓我比以往更開心! 如果你覺得用英文和我溝通有點困難，也可以直接用中文和我交流！ (ChatGPT Translate)
 <br></br>
