@@ -22,7 +22,7 @@ A person currently in UK doing education (college) and planning to do university
 - Yuri Enjoyer
 - Computer Enjoyer
 - Game Enjoyer
-- VTuber Enjoyer <mark> <- NEW!<mark/>
+- VTuber Enjoyer
 
 <table>
   <tr>
@@ -160,6 +160,8 @@ These website contain my personal comment and note on
   <td>Roblox (Part of)</td>
 </tr>
   <td>HELLDIVER II</td>
+</tr>
+  <td>Cyberpunk: 2077 (Base game & Phantom Liberty)</td>
 </tr>
   <td>OMORI</td>
 </tr>
